@@ -1,0 +1,41 @@
+{
+  "kiwi": {
+    "category": "Wet Waste",
+    "material": "Organic Fruit",
+    "bin": "Green Bin",
+    "compostable": true,
+    "recyclable": false,
+    "robot_action": "Pick gently and place into wet waste bin.",
+    "disposal": "Can be composted."
+  },
+
+  "banana peel": {
+    "category": "Wet Waste",
+    "material": "Organic",
+    "bin": "Green Bin",
+    "compostable": true,
+    "recyclable": false,
+    "robot_action": "Place in compost bin.",
+    "disposal": "Suitable for compost."
+  },
+
+  "plastic bottle": {
+    "category": "Recyclable Waste",
+    "material": "PET Plastic",
+    "bin": "Blue Bin",
+    "compostable": false,
+    "recyclable": true,
+    "robot_action": "Pick from center and place in recyclable bin.",
+    "disposal": "Recycle after rinsing."
+  },
+
+  "paper": {
+    "category": "Dry Waste",
+    "material": "Paper",
+    "bin": "Blue Bin",
+    "compostable": false,
+    "recyclable": true,
+    "robot_action": "Stack carefully.",
+    "disposal": "Recycle."
+  }
+}
