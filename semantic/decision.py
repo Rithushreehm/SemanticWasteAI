@@ -60,40 +60,46 @@ def make_decision(semantic_result):
 
     wet_objects = [
 
-        "banana peel",
-        "orange peel",
-        "apple peel",
-        "fruit peel",
-        "fruit waste",
+        # Fruits
+    "banana",
+    "banana peel",
+    "orange",
+    "orange peel",
+    "apple",
+    "apple peel",
+    "melon",
+    "melon slice",
+    "watermelon",
+    "watermelon slice",
+    "papaya",
+    "mango",
+    "pineapple",
+    "fruit",
+    "fruit peel",
+    "fruit waste",
 
-        "vegetable peel",
-        "vegetable waste",
+    # Vegetables
+    "vegetable",
+    "vegetable peel",
+    "vegetable waste",
 
-        "food waste",
-        "food leftovers",
-        "food leftover",
-        "food scrap",
-        "food scraps",
-        "leftover food",
+    # Food
+    "food",
+    "food waste",
+    "food leftovers",
+    "food scrap",
+    "food scraps",
 
-        "organic waste",
-        "organic matter",
-
-        "leaves",
-        "leaf waste",
-        "garden waste",
-        "plant waste",
-
-        "banana",
-        "orange",
-        "apple",
-        "fruit",
-        "vegetable"
+    # Organic
+    "organic waste",
+    "leaf",
+    "leaves",
+    "garden waste"
     ]
 
     for item in wet_objects:
 
-        if item in object_name:
+        if item in object_name or item in material:
 
             return {
                 "category": "Wet Waste",
