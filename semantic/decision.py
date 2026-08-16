@@ -55,6 +55,36 @@ def make_decision(semantic_result):
     print("AI Category:", category)
 
     # ======================================================
+    # SAFETY GATE: NON-WASTE OBJECTS
+    # ======================================================
+
+    non_waste_objects = [
+        "person",
+        "face",
+        "human",
+        "hand",
+        "head",
+        "body",
+        "skin",
+        "phone",
+        "mobile",
+        "wallet",
+        "keys",
+        "spectacles",
+        "glasses",
+        "watch",
+        "shoe",
+        "shoes"
+    ]
+
+    for item in non_waste_objects:
+        if item in object_name or item in material:
+            return {
+                "category": "Not Waste",
+                "bin": "UNKNOWN_BIN",
+                "action": "IGNORE_OBJECT"
+            }
+    # ======================================================
     # RULE 1: ORGANIC / WET WASTE
     # ======================================================
 
